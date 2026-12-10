@@ -87,6 +87,8 @@
         <li><a href="#lex">Lexmark</a></li>
         <li><a href="#hp">HP</a></li>
         <li><a href="#ricoh">Ricoh</a></li>
+        <li><a href="#ricoh">Canon</a></li>
+        <li><a href="#ricoh">Xerox</a></li>
     </ul>
 </div>
 <div class="main-content">
@@ -646,9 +648,39 @@
             <img src="images/ricoh/Ricoh-2.png" alt="Ricoh configuration"><br><br>
             Enter the desired IP address. Select the DHCP Inactive button to set a static IP address. Enter the Admin password and click OK to save. Input the new assigned IP in the Browser and check to see if the device has the new IP.<br><br>
             <img src="images/ricoh/Ricoh-3.png" alt="Ricoh configuration"><br><br>
-                      </p>
+          </p>
           <p>
-            <h3>Xerox</h3>
+            <h3 id="canon">Canon</h3>
+            To get the currently assigned IP address on recent printers.<br><br>
+            1) On the control panel, press [Status Monitor] in the [Home] screen or other location. [Home] Screen<br>
+            The [Status Monitor] screen is displayed.<br>
+            2) Press [Network Information]  [IPv4] or [IPv6].<br>
+            3) View the settings<br><br>
+            <img src="images/canon/canon-0.png" alt="Canon configuration"><br><br>
+            Navigate to the printers local IP address in a Web Browser. Initial configuration requires a Remote UI password is set.<br><br>
+            Set the Remote UI Password.<br>
+            To access the Remote UI and Send Function Setting Tool, you must set the Remote UI Password.<br>
+            Administrator privileges are required to configure the setting.<br>
+            [Home] screen on the control panel  [Menu]  [Management Settings]  [License/Other] or [Remote UI Settings/Update Firmware]  [Remote UI Settings]  [Use Password]  [On]  enter the password  [Apply]  enter the password again  [Apply]<br>
+            * You cannot set a password consisting of all zeros, such as "0000."<br>
+            * A Remote UI password is not required when Department ID Management is enabled.<br><br>
+            After configuration you should see a login screen. Select System Manager Mode and the password.<br><br>
+             <img src="images/canon/canon-0.a.png" alt="Canon configuration"><br><br>
+            When successfully logged in, click on the Settings/Regstration button on the right of the screen.<br><br>
+             <img src="images/canon/canon-1.png" alt="Canon configuration"><br><br>
+            Click on Network Settings in the left margin.<br><br>
+             <img src="images/canon/canon-2.png" alt="Canon configuration"><br><br>
+            Click on IPv4 Settings in the center of the screen.<br><br>
+             <img src="images/canon/canon-3.png" alt="Canon configuration"><br><br>
+            Click the Edit button in the upper right corner.<br><br>
+             <img src="images/canon/canon-4.png" alt="Canon configuration"><br><br>
+             Select from the Select Protocol: options to Off. Do the same for Auto IP:.<br>
+             Enter the desired static IP address. The subnet mask and gateway values should already be plugged in. Click Save.<br><br>
+             <b>**The printer will have to be power cycled for the IP setting to take effect.</b><br><br>
+            <img src="images/canon/canon-5.png" alt="Canon configuration"><br><br> 
+          </p>
+          <p>
+            <h3 id="xerox">Xerox</h3>
             Xerox printers do not by default display their IP address. To get this information it will be necessary to print a configuration report.<br>
             At the printers panel, press the settings button, it may look like a gear or a wrench icon. When in this menu use the arrow buttons to advance through until you see the "Reports" menu and press the "OK" button. Use the arrow buttons again to advance to the "Network Configuration" or "System Summary" report. Click OK to select and print.<br>
             Look for the IPv4 IP address. It should start with "10." or "192.168" in most cases. If you see an IP address starting with "169", this is a self assigned IP and happens when the printer can not get a dynamically assigned IP from the firewall. This is normally caused by a conectivity issue such as a faulty cable.<br>
