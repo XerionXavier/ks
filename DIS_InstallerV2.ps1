@@ -541,11 +541,11 @@ Write-Host "File updated successfully with DeviceName=$userInput!" -ForegroundCo
         #
         #Download ECC Service to C:\DIS
         Write-Host "Downloading ECCService to C:\DIS\..." -ForegroundColor Green
-        $URI = "https://dis-ts-files.s3.us-west-2.amazonaws.com/Public/im/im41922k.exe"
-        $Path= "C:\DIS\im41922k.exe"
+        $URI = "https://dis-ts-files.s3.us-west-2.amazonaws.com/Public/im/im41922m.exe"
+        $Path= "C:\DIS\im41922m.exe"
         $ProgressPreference = 'SilentlyContinue'
         Invoke-WebRequest -URI $URI -OutFile $Path
-        C:\DIS\im41922k.exe
+        C:\DIS\im41922m.exe
         SetPower   
         #
         #Set ECCService and ECCCommand as Admin
@@ -591,8 +591,8 @@ Write-Host "File updated successfully with DeviceName=$userInput!" -ForegroundCo
         #Download Java32 and install
         Write-Host "Downloading and installing Java32 --silent" -ForegroundColor Green
         $ProgressPreference = 'SilentlyContinue'
-        Invoke-WebRequest https://javadl.oracle.com/webapps/download/AutoDL?BundleId=250127_d8aa705069af427f9b83e66b34f5e380 -OutFile "C:\DIS\Java32-Offline-Installer.exe"
-        #
+        Invoke-WebRequest https://javadl.oracle.com/webapps/download/AutoDL?BundleId=254204_0d75e87f2be44001b911a40e63560df4 -OutFile "C:\DIS\Java32-Offline-Installer.exe"
+        # 
         #Start the installer
         Write-Host "Starting Java32 installation.." -ForegroundColor Green
         C:\DIS\Java32-Offline-Installer.exe /s
