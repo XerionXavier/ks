@@ -371,6 +371,13 @@
           With the writer stopped and the *LAN device VARIED OFF, Open Work with Device Descriptions with the command WRKDEVD *PRT.<br>
           Place a 2 in the Opt column next to the device to change.<br><br>
           <img src="images/green-screen-change-1.png" alt="Green Screen endwtr lan ended"><br><br>
+          Steps for LPR printer.<br>
+          LPR devices do not require the Writer is stopped nor is there anything to VARY OFF before changing the description. However, you will have to stop the writer before you can change the IP address.<br>
+          Type ENDWTR (DIS ID) on a command line to stop a running writer. Place a 2 next to the LPR description you wish to change.<br><br>
+          <img src="images/lpr-change-description-2.png" alt="Change LPR description"><br><br>
+          Page down all the way to the bottom,click on the description line and edit. Be sure to have a single quote at the beginning and the end of the description. You can also remove <b>BOTH</b> quotes and they will be added automatically when the document is saved. Hit the ENTER key to save changes.<br><br>
+          <img src="images/lpr-change-description-1.png" alt="Change LPR description"><br><br>
+          </p>
           With the writer stopped and the *LAN device VARIED OFF, Open Work with Device Descriptions with the command WRKDEVD *PRT.<br>
           Use the page down key to the next page that shows the manufacturer type and model (MFRTYPMDL). In this case it is set for a Lexmark printer with *LEXOPTRA designated.<br>
           There other type designations that can be used that equate to a "Driver" when compared to other operating systems. For example, an HP printer may require a *HP4 or *HP5SI designation to operate correctly.<br>
@@ -405,15 +412,6 @@
           The E1 ID is missing from the Writer column and is down. Since it is a *LAN printer from the description in the previous screen the start command is STRPRTWTR E1.<br>
           Had it been the E5 Writer the command would be STRRMTWTR E5 since it is a LPR device.<br><br>
           <img src="images/green-screen-change-7.png" alt="Green Screen change refresh"><br><br>
-          <h3 id="change-description"></h3><p>
-          Steps for LPR printer.<br>
-          LPR devices do not require the Writer is stopped nor is there anything to VARY OFF before changing the description. However, you will have to stop the writer before you can change the IP address.<br>
-          Type ENDWTR (DIS ID) on a command line to stop a running writer. Place a 2 next to the LPR description you wish to change.<br><br>
-          <img src="images/lpr-change-description-2.png" alt="Change LPR description"><br><br>
-          Page down all the way to the bottom,click on the description line and edit. Be sure to have a single quote at the beginning and the end of the description. You can also remove <b>BOTH</b> quotes and they will be added automatically when the document is saved. Hit the ENTER key to save changes.<br><br>
-          <img src="images/lpr-change-description-1.png" alt="Change LPR description"><br><br>
-          </p></h3>
-          </p>
           <h3 id="stop-writer">Stopping the print Writer.</h3>
           <p>
             From a command line, Type ENDWTR and the DIS ID of the device, hit Enter.<br><br>
