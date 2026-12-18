@@ -398,13 +398,21 @@
           *LAN connected devices use the STRPRTWTR (DIS ID) command. For example STR<b>PRT</b>WTR E1<br>
           LPR connected devices use the STRRMTWTR (DIS ID) would look like STR<b>RMT</b>WTR E3.<br>
           KPS printers with a stopped writer normally indicate that Keystone is not running on the host PC or that the TN5250 emulator is<a href="#kps-trouble"> disconnected</a>.<br><br>
+          Get the type of networked connected printer LPR or *LAN with the WRKDEVD *PRT command at a prompt line or by the Quantum key combo Alt+a from the Home screen.<br><br>
           <img src="images/green-screen-change-5.png" alt="Green Screen change refresh"><br><br>
+          Type the command WRKOUTQ to view the list of running Writers<br><br>
+          <img src="images/green-screen-change-6.png" alt="Green Screen change refresh"><br><br>
+          The E1 ID is missing from the Writer column and is down. Since it is a *LAN printer from the description in the previous screen the start command is STRPRTWTR E1.<br>
+          Had it been the E5 Writer the command would be STRRMTWTR E5 since it is a LPR device.<br><br>
+          <img src="images/green-screen-change-7.png" alt="Green Screen change refresh"><br><br>
+          <h3 id="change-description"></h3><p>
           Steps for LPR printer.<br>
           LPR devices do not require the Writer is stopped nor is there anything to VARY OFF before changing the description. However, you will have to stop the writer before you can change the IP address.<br>
           Type ENDWTR (DIS ID) on a command line to stop a running writer. Place a 2 next to the LPR description you wish to change.<br><br>
           <img src="images/lpr-change-description-2.png" alt="Change LPR description"><br><br>
           Page down all the way to the bottom,click on the description line and edit. Be sure to have a single quote at the beginning and the end of the description. You can also remove <b>BOTH</b> quotes and they will be added automatically when the document is saved. Hit the ENTER key to save changes.<br><br>
           <img src="images/lpr-change-description-1.png" alt="Change LPR description"><br><br>
+          </p></h3>
           </p>
           <h3 id="stop-writer">Stopping the print Writer.</h3>
           <p>
